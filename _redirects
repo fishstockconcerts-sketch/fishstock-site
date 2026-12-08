@@ -1,0 +1,9 @@
+# Old fishstockmusic.com pages -> new pages (permanent redirects keep Google rankings and old links working)
+/index.htm                                  /                 301
+/index.html                                 /                 301
+/door-county-concerts.shtml                 /#season          301
+/concerts.html                              /#season          301
+/about-fishstock-concerts.shtml             /story.html       301
+/news-fishstock-music-concerts.shtml        /#season          301
+/concert-testimonials.shtml                 /story.html       301
+/contact-fishstock-live-music.shtml         /visit.html       301
