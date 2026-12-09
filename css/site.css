@@ -263,6 +263,12 @@ img{max-width:100%;display:block}
 .finale-num{flex-shrink:0;text-align:center;background:color-mix(in srgb,var(--cherry) 12%,transparent);border-radius:16px;padding:14px 20px}
 .finale-num strong{display:block;font-family:"Fraunces",serif;font-size:3rem;line-height:1;color:var(--cherry)}
 .finale-num span{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.finale-media{position:relative;flex-shrink:0;width:220px}
+.finale-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:14px}
+.finale-media .finale-num{position:absolute;right:-14px;bottom:-14px;background:var(--card);border:2px solid var(--cherry);padding:8px 12px;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
+.finale-media .finale-num strong{font-size:2.2rem}
+.finale-media .finale-num span{font-size:.65rem}
+@media (max-width:600px){.finale-media{width:100%;max-width:300px}}
 .show-finale h3{font-size:1.6rem}
 @media (max-width:600px){.show-finale{flex-direction:column;align-items:flex-start}}
 .topbar{display:block;text-align:center;text-decoration:none;background:#1f6f9a;color:#fff;font-size:.9rem;padding:9px 16px;line-height:1.35}
