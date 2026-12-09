@@ -266,6 +266,7 @@ img{max-width:100%;display:block}
 .finale-media{position:relative;flex-shrink:0;width:220px;order:2;margin-left:auto}
 .finale-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:14px}
 .finale-media .finale-num{position:absolute;left:-14px;bottom:-14px;background:var(--card);border:2px solid var(--cherry);padding:8px 12px;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
+.tag.tag-streak{background:var(--cherry);color:#fff;font-weight:700}
 .finale-media .finale-num strong{font-size:2.2rem}
 .finale-media .finale-num span{font-size:.65rem}
 @media (max-width:600px){.finale-media{width:100%;max-width:300px;order:0;margin-left:14px}}
