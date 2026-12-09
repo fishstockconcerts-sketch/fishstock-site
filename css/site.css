@@ -174,7 +174,10 @@ img{max-width:100%;display:block}
 .story-photo figcaption{font-size:.85rem;color:var(--muted);margin-top:8px}
 .crew-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:760px){.crew-photos{grid-template-columns:1fr}}
-.crew-photos .board img{aspect-ratio:3/2}
+.crew-photos .board img{aspect-ratio:3/2;display:block}
+.crew-photos .board{position:relative;margin:0}
+.crew-photos .board figcaption{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);margin:0!important;background:rgba(20,24,28,.72);color:#fff!important;font-size:.78rem!important;line-height:1.35;padding:4px 10px;border-radius:12px}
+@media (max-width:760px){.crew-photos .board figcaption{font-size:.7rem!important;left:6px;bottom:6px;max-width:calc(100% - 12px)}}
 .v-photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:16px}
 
 @media (max-width:560px){.stage-strip{grid-template-columns:repeat(2,1fr)}}
