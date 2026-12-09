@@ -72,7 +72,7 @@
     <div class="notice">
       <img loading="lazy" class="notice-img" src="img/12-4f84159e.jpg" alt="Hand-painted sign reading See you in 2027">
       <div style="flex:1;min-width:220px">
-        <h3 id="cd-head">The 40th-season lineup drops January 15.</h3>
+        <h3 id="cd-head">The 2027 lineup drops January 15.</h3>
         <p id="cd-sub">Join the email list to see it first, and we'll tell you the moment tickets go on sale February 1.</p>
         <div class="social social-dark">
         <a href="https://www.facebook.com/458925047630194/" target="_blank" rel="noopener" aria-label="Fishstock on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H6v4h3v9h4v-9h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg><span>Facebook</span></a>
@@ -227,7 +227,7 @@
       <!-- Shown when there are no shows on sale yet, or if the widget can't load -->
       <div id="dct-fallback" class="tix-status">
         <div class="presale">
-          <div class="eyebrow">2027 · our 40th season</div>
+          <div class="eyebrow">2027 season</div>
           <h3>Tickets go on sale February 1.</h3>
           <p>The lineup is announced January 15. Get on the list and we'll email you the day seats open.</p>
           <div class="tix-actions">
@@ -329,7 +329,7 @@
   if(!d) return;
   var toLineup=Math.ceil((lineup-now)/day), toSale=Math.ceil((sale-now)/day);
   if(toLineup>0){ d.textContent=toLineup; l.textContent=toLineup===1?'day to go':'days to go'; }
-  else if(toSale>0){ h.textContent='The 40th-season lineup is out!'; s.textContent='Tickets go on sale February 1. Join the email list and we\'ll tell you the moment seats open.'; d.textContent=toSale; l.textContent=toSale===1?'day to tickets':'days to tickets'; }
+  else if(toSale>0){ h.textContent='The 2027 lineup is out!'; s.textContent='Tickets go on sale February 1. Join the email list and we\'ll tell you the moment seats open.'; d.textContent=toSale; l.textContent=toSale===1?'day to tickets':'days to tickets'; }
   else { box.style.display='none'; h.textContent='Tickets are on sale now.'; s.textContent='Pick your Sunday and your seats on Door County Tickets.'; }
 })();
 </script>
