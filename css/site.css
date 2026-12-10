@@ -428,3 +428,16 @@ footer .logo{font-size:1.8rem;display:inline-block;margin-bottom:10px}
 @media (max-width:860px){.visit-2{grid-template-columns:1fr}}
 .hero h1 em{display:block}.hero h1 .nw{white-space:nowrap}
 @media (max-width:420px){.hero h1 .nw{white-space:normal}}
+/* mobile: wrap menu instead of hiding links off-screen */
+@media (max-width:760px){
+  .nav ul{flex-wrap:wrap;overflow:visible;white-space:normal;justify-content:center;gap:4px 16px}
+}
+/* phones: two TBA cards per row */
+@media (max-width:600px){
+  .shows{grid-template-columns:repeat(2,1fr);gap:10px}
+  .show.tba{padding:14px 14px}
+  .show.tba .date{font-size:.68rem}
+  .show.tba h4,.show.tba h3{font-size:1rem}
+}
+.lineup-head{justify-content:flex-start}
+@media (max-width:600px){.lineup-head{justify-content:flex-start}}
