@@ -416,3 +416,11 @@ footer .logo{font-size:1.8rem;display:inline-block;margin-bottom:10px}
 .sec-head.story-headline h1{font-size:clamp(2.2rem,4.2vw,3.4rem);font-weight:800;margin-top:12px}
 .anniv-mark{width:230px;height:230px;flex-shrink:0;border-radius:24px;box-shadow:0 18px 36px -14px rgba(0,0,0,.45);transform:rotate(-2deg)}
 @media (max-width:860px){.anniv-mark{width:180px;height:180px;transform:none}}
+/* tickets: facts folded into the card */
+.tix-facts-inline{margin:22px 0 0;gap:0;border-top:1px solid var(--line);padding-top:18px}
+.tix-facts-inline div{background:none;border:0;border-radius:0;padding:4px 16px;border-left:1px solid var(--line)}
+.tix-facts-inline div:first-child{border-left:0;padding-left:0}
+@media (max-width:700px){.tix-facts-inline{row-gap:14px}.tix-facts-inline div:nth-child(3){border-left:0;padding-left:0}}
+.tix-link{color:var(--cherry);font-weight:600}
+.pull-story{margin:28px 0}
+#seating .chart{margin-top:0}
