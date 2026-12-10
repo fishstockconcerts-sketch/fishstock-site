@@ -424,3 +424,5 @@ footer .logo{font-size:1.8rem;display:inline-block;margin-bottom:10px}
 .tix-link{color:var(--cherry);font-weight:600}
 .pull-story{margin:28px 0}
 #seating .chart{margin-top:0}
+.visit-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:860px){.visit-2{grid-template-columns:1fr}}
