@@ -426,3 +426,5 @@ footer .logo{font-size:1.8rem;display:inline-block;margin-bottom:10px}
 #seating .chart{margin-top:0}
 .visit-2{grid-template-columns:repeat(2,1fr)}
 @media (max-width:860px){.visit-2{grid-template-columns:1fr}}
+.hero h1 em{display:block}.hero h1 .nw{white-space:nowrap}
+@media (max-width:420px){.hero h1 .nw{white-space:normal}}
